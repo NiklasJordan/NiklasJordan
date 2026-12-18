@@ -8,7 +8,7 @@ I’m a **Geologist** working on safer communities, based in Denmark 🇩🇰. I
 
 - **[geofare →](https://geofare.dk/)** – my independent climate risk consultancy: physical climate risk assessment, spatial analysis and risk communication, with tools for emergency planners and climate adaptation teams.
 - **[FloodReady.dk →](https://floodready.dk/)** – a free flood risk check for every Danish home (stormflod, skybrud, grundvand, vandløb), plus advice on how to adapt. Launching soon.
-- By day, I support users of EUMETSAT's data services (Data Store, EUMDAC, EUMETView) via Innoflair 🛰️
+- By day, I support users of [EUMETSAT](https://www.eumetsat.int/)'s data services (Data Store, EUMDAC, EUMETView) via [Innoflair](https://innoflair.com/) 🛰️
 
 #### 🌱 Earlier & ongoing
 
